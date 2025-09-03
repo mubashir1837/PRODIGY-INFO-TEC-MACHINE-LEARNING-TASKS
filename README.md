@@ -78,3 +78,4 @@ README.md
 ## License
 
 This project is for educational purposes.
+Mubashir Ali - Founder @ Code with Bismillah | Aspiring Bioinformatics & Data Science Professional | Bridging Biology & Data | Researcher | Genomics, Machine Learning, AI | Python, R, Bioinformatics Tools
